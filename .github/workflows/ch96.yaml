@@ -15,5 +15,5 @@ jobs:
   ch96:
     uses: teiram/Template_MiSTer_ch96/.github/workflows/ch96-core.yml@master
     with:
-      revision: Amstrad-PCW_ch96      # .qsf to build (without extension)
+      revision: PCW_ch96              # .qsf to build (without extension)
       core: Amstrad-PCW               # -> releases/Amstrad-PCW-AAAAMMDD_ch96.rbf
